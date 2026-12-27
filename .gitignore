@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+GNN_INVESTIGATION_SUMMARY.md
+
+# Locally generated report files and extracted header image
+link_prediction_report*.pdf
+old_logo.png
+*:Zone.Identifier

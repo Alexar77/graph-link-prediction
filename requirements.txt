@@ -1,0 +1,15 @@
+# DGL 2.1.0 only works together with these PyTorch versions (Python 3.10 or 3.11)
+torch==2.2.1
+torchdata==0.7.1
+dgl==2.1.0
+numpy<2
+networkx
+scipy
+scikit-learn
+node2vec==0.5.0
+gensim>=4.3
+# DGL imports these but does not install them
+packaging
+pandas
+pydantic
+pyyaml
